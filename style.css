@@ -9,6 +9,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    height: 70px;
 }
 
 .logo>h2 {
@@ -53,6 +54,67 @@
 
 #navigetion>ul>li>a:hover {
     background-color: #044b92;
+}
+
+#click {
+    display: none;
+}
+
+.menu-bar {
+    display: none;
+    font-size: 22px;
+    color: white;
+    cursor: pointer;
+}
+
+/* responsiv desine code here */
+
+@media only screen and (max-width:940px) {
+
+    #navigetion ul {
+        position: fixed;
+        flex-direction: column;
+        top: 70px;
+        width: 100%;
+        height: 100vh;
+        background-color: rgb(7, 93, 179);
+        padding-top: 20px;
+        left: -100%;
+        transition: all 0.5s ease;
+       
+    }
+
+    
+    .dropdown-manu {
+        display: none;
+    }
+
+    #navigetion ul li a {
+        border-right: none;
+    }
+
+    #navigetion>ul>li:first-child {
+        border: none;
+    }
+
+    #navigetion ul li a:hover {
+        background: none;
+        color: red;
+    }
+
+    #click:checked ~ ul{
+        left: 0%;
+    }
+    #click:checked ~ .menu-bar i::before{
+        content: "\f00d";
+        color: red;
+    }
+   
+    .menu-bar{
+        display: block;
+        margin-right: 30px;
+    }
+
 }
 
 /* dropdown-manu-css-code-hear */
@@ -543,42 +605,42 @@
 }
 
 /* section 7 form blog Css code hare */
- 
-.blog-container{
+
+.blog-container {
     width: 800px;
     margin: auto;
-   margin-bottom: 50px;
+    margin-bottom: 50px;
 }
 
-.blog-title{
+.blog-title {
     text-align: center;
     margin: 20px 0;
 }
 
-.blog-title>h4{
+.blog-title>h4 {
     letter-spacing: 5px;
     margin-top: 10px;
     color: gray;
 }
 
-.blog-item-parent{
+.blog-item-parent {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-gap: 25px;
 }
 
-.blog-image-icon-div{
+.blog-image-icon-div {
     position: relative;
     overflow: hidden;
 }
 
-.blog-image{
+.blog-image {
     max-width: 100%;
     height: 200px;
     transition: 0.5s;
 }
 
-.blog-icon{
+.blog-icon {
     position: absolute;
     top: 0;
     left: 0;
@@ -592,31 +654,33 @@
     opacity: 0;
     transition: 0.5s;
 }
-.blog-image-icon-div:hover .blog-icon{
+
+.blog-image-icon-div:hover .blog-icon {
     opacity: 1;
     background-color: #0000007e;
 }
 
 
-.blog-image-icon-div:hover .blog-image{
+.blog-image-icon-div:hover .blog-image {
     transform: scale(1.6);
 }
 
-.blog-icon i{
+.blog-icon i {
     font-size: 30px;
     margin-bottom: 20px;
 }
 
-.single-item-text{
+.single-item-text {
     text-align: center;
     margin: 10px 0;
 }
 
-.single-item-text p{
+.single-item-text p {
     margin-top: 10px;
     color: rgba(71, 71, 71, 0.568);
 
 }
+
 /* section 8 form content css code hare */
 
 .contract-form-container {
